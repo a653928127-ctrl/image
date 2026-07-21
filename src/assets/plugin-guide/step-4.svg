@@ -1,0 +1,10 @@
+<svg width="520" height="300" viewBox="0 0 520 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="520" height="300" rx="24" fill="#F7F7F7"/>
+  <rect x="62" y="56" width="184" height="188" rx="20" fill="white" stroke="#DCDCDC"/>
+  <rect x="88" y="92" width="132" height="24" rx="12" fill="#BCFE3D"/>
+  <rect x="88" y="136" width="100" height="16" rx="8" fill="#E6E6E6"/>
+  <rect x="88" y="166" width="120" height="16" rx="8" fill="#E6E6E6"/>
+  <rect x="310" y="92" width="148" height="116" rx="18" fill="white" stroke="#DCDCDC" stroke-dasharray="8 8"/>
+  <path d="M245 150h48M276 126l27 24-27 24" stroke="#1E1E1E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="342" y="158" font-family="Arial, sans-serif" font-size="16" fill="#696969">Drop folder</text>
+</svg>

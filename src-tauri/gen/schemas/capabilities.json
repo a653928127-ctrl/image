@@ -1,0 +1,1 @@
+{"main-window":{"identifier":"main-window","description":"Allow the main window edge drag regions to move the macOS app window.","local":true,"windows":["main"],"permissions":["core:window:allow-start-dragging","core:window:allow-internal-toggle-maximize"]}}

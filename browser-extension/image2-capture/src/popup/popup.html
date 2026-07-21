@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image2 Capture</title>
+    <style>
+      body {
+        color: #18181b;
+        font: 13px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        margin: 0;
+        width: 360px;
+      }
+
+      main {
+        padding: 16px;
+      }
+
+      h1 {
+        font-size: 16px;
+        line-height: 1.2;
+        margin: 0 0 12px;
+      }
+
+      p {
+        color: #71717a;
+        margin: 0;
+      }
+
+      section + section {
+        border-top: 1px solid #e4e4e7;
+        margin-top: 14px;
+        padding-top: 14px;
+      }
+
+      h2 {
+        color: #27272a;
+        font-size: 12px;
+        line-height: 1.2;
+        margin: 0 0 8px;
+      }
+
+      ul {
+        color: #52525b;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      li + li {
+        margin-top: 6px;
+      }
+
+      kbd {
+        background: #f4f4f5;
+        border: 1px solid #e4e4e7;
+        border-radius: 6px;
+        color: #27272a;
+        display: inline-block;
+        font-size: 12px;
+        margin: 0 3px;
+        padding: 1px 6px 2px;
+      }
+
+      code {
+        background: #f8fafc;
+        border: 1px solid #e4e4e7;
+        border-radius: 7px;
+        color: #18181b;
+        display: block;
+        font: 12px/1.45 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        margin-top: 8px;
+        overflow-wrap: anywhere;
+        padding: 8px;
+        user-select: text;
+      }
+
+      button {
+        align-items: center;
+        background: #18181b;
+        border: 0;
+        border-radius: 8px;
+        color: #fff;
+        cursor: pointer;
+        display: inline-flex;
+        font: 600 12px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        height: 30px;
+        justify-content: center;
+        padding: 0 10px;
+      }
+
+      button.secondary {
+        background: #f4f4f5;
+        color: #27272a;
+      }
+
+      .actions {
+        display: flex;
+        gap: 8px;
+        margin-top: 8px;
+      }
+
+      .copy-status {
+        color: #16a34a;
+        min-height: 18px;
+        margin-top: 8px;
+      }
+
+      .extension-id {
+        color: #18181b;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        overflow-wrap: anywhere;
+        user-select: text;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Image2 Capture</h1>
+      <section>
+        <h2>采集方式</h2>
+        <ul>
+          <li><kbd>Command</kbd> + 右键：采集鼠标下素材</li>
+          <li><kbd>Alt</kbd> + 右键：采集鼠标下素材</li>
+          <li>拖到右侧角标：采集图片或视频</li>
+          <li>连续按两下 <kbd>Command</kbd>：框选截图采集</li>
+        </ul>
+      </section>
+      <section>
+        <h2>本机桥接</h2>
+        <p>当前扩展 ID：<span class="extension-id" id="extension-id">读取中...</span></p>
+        <div class="actions">
+          <button type="button" class="secondary" id="copy-extension-id">复制扩展 ID</button>
+        </div>
+        <p>桥接异常时，在项目目录执行：</p>
+        <h2>安装/重装桥接</h2>
+        <code id="repair-command">正在生成修复命令...</code>
+        <h2>检查桥接</h2>
+        <code id="doctor-command">正在生成检查命令...</code>
+        <div class="actions">
+          <button type="button" id="copy-repair-command">复制修复命令</button>
+          <button type="button" class="secondary" id="copy-doctor-command">复制检查命令</button>
+        </div>
+        <p class="copy-status" id="copy-status"></p>
+        <p>执行后回到扩展管理页重载 Image2 Capture。</p>
+        <p>
+          如果网页提示插件刚刚更新或重载过，请刷新当前网页后再采集。
+        </p>
+      </section>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
